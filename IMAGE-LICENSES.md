@@ -9,4 +9,4 @@ The two Wikimedia Commons photos are stored as original image files. The website
 
 Commons lists no personality-rights warning for either file. The family photo depicts hands holding a paper cutout. The bridge photo depicts a couple, and its source page provides no model release.
 
-The site owner supplied the individual therapy, anxiety, youth social empowerment, and assessment files. They are stored as `individual-therapy.png`, `anxiety.jpeg`, `social.jpeg`, and `psych-assessment.png`. The supplied files were copied as-is and the website scales and crops their display. Creator credits, original sources, licenses, and any model releases for those four files were not supplied.
+The site owner supplied the individual therapy, anxiety, youth social empowerment, and assessment files. They are stored as `individual-therapy.png`, `anxiety.jpeg`, `social.jpeg`, and `psych-assessment.jpeg`. The supplied files were copied as-is and the website scales and crops their display. Creator credits, original sources, licenses, and any model releases for those four files were not supplied.
