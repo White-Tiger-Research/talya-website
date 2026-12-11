@@ -428,7 +428,7 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 				<div class="elementor-element elementor-element-472794a1 elementor-invisible elementor-widget elementor-widget-heading" data-id="472794a1" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;_animation_delay&quot;:500}" data-widget_type="heading.default">
 					<h2 class="elementor-heading-title elementor-size-default">יש לכם שאלות נוספות? <br> השאירו פרטים ואצור קשר בהקדם!</h2>				</div>
 				<div class="elementor-element elementor-element-76c4d93 elementor-button-align-stretch elementor-widget elementor-widget-form" data-id="76c4d93" data-element_type="widget" data-e-type="widget" data-settings="{&quot;step_next_label&quot;:&quot;Next&quot;,&quot;step_previous_label&quot;:&quot;Previous&quot;,&quot;button_width&quot;:&quot;100&quot;,&quot;step_type&quot;:&quot;number_text&quot;,&quot;step_icon_shape&quot;:&quot;circle&quot;}" data-widget_type="form.default">
-							<form class="elementor-form" method="post" name="New Form" aria-label="New Form">
+							<form class="elementor-form" method="post" action="mailto:talyag3@gmail.com" enctype="text/plain" data-contact-mailto name="New Form" aria-label="New Form">
 			<input type="hidden" name="post_id" value="124"/>
 			<input type="hidden" name="form_id" value="76c4d93"/>
 			<input type="hidden" name="referer_title" value="מרכז טליה לפסיכותרפיה CBT | טיפול פרטני | טיפול בהפרעות חרדה" />
@@ -465,6 +465,19 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 				</div>
 			</div>
 		</form>
+<p>לחיצה על שלח תפתח את יישום הדואר שלך. יש לשלוח את ההודעה משם.</p>
+<script>
+document.addEventListener('submit', function(event) {
+  const form = event.target;
+  if (!form.matches('form[data-contact-mailto]')) return;
+  event.preventDefault();
+  event.stopImmediatePropagation();
+  if (!form.reportValidity()) return;
+  const fields = new FormData(form);
+  const body = [['שם מלא','name'],['טלפון','field_93ae66a'],['אימייל','email'],['הודעה','message']].map(([label,key]) => label + ': ' + (fields.get('form_fields[' + key + ']') || '')).join('\r\n');
+  window.location.href = 'mailto:talyag3@gmail.com?subject=' + encodeURIComponent('פנייה חדשה מאתר מרכז טליה') + '&body=' + encodeURIComponent(body);
+}, true);
+</script>
 						</div>
 				<div class="elementor-element elementor-element-4bb2ec18 elementor-shape-rounded elementor-grid-0 e-grid-align-center elementor-widget elementor-widget-social-icons" data-id="4bb2ec18" data-element_type="widget" data-e-type="widget" data-widget_type="social-icons.default">
 							<div class="elementor-social-icons-wrapper elementor-grid" role="list">
